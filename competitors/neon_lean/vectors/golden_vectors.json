@@ -1,0 +1,151 @@
+{
+  "codec": "NeonZ5",
+  "format": "Z5PK",
+  "version": 1,
+  "vectors": [
+  {
+    "name": "01_empty",
+    "description": "Empty 0-byte input (16-byte header, 0 blocks)",
+    "raw_file": "vectors/01_empty.bin",
+    "zpk_file": "vectors/01_empty.zpk",
+    "raw_size": 0,
+    "zpk_size": 16,
+    "force_lz": false,
+    "raw_fnv1a64": "cbf29ce484222325",
+    "zpk_fnv1a64": "f108bd3dbb22b8b8",
+    "first_block": "empty_frame(0_blocks)"
+  },
+  {
+    "name": "02_one_byte",
+    "description": "Single 1-byte input (0x42)",
+    "raw_file": "vectors/02_one_byte.bin",
+    "zpk_file": "vectors/02_one_byte.zpk",
+    "raw_size": 1,
+    "zpk_size": 20,
+    "force_lz": false,
+    "raw_fnv1a64": "af63ff4c86022805",
+    "zpk_fnv1a64": "a9b69502e73788c3",
+    "first_block": "BLOCK_RAW"
+  },
+  {
+    "name": "03_rle_const_block",
+    "description": "8 KiB constant 0x5A (triggers BLOCK_RLE, 4-byte block)",
+    "raw_file": "vectors/03_rle_const_block.bin",
+    "zpk_file": "vectors/03_rle_const_block.zpk",
+    "raw_size": 8192,
+    "zpk_size": 20,
+    "force_lz": false,
+    "raw_fnv1a64": "da25f6dbc2392325",
+    "zpk_fnv1a64": "e00c27695d925f49",
+    "first_block": "BLOCK_RLE"
+  },
+  {
+    "name": "04_rle_offset_1_lz",
+    "description": "Overlapping RLE offset=1 inside BLOCK_LZ (header + 4096x 'A' + trailer)",
+    "raw_file": "vectors/04_rle_offset_1_lz.bin",
+    "zpk_file": "vectors/04_rle_offset_1_lz.zpk",
+    "raw_size": 4111,
+    "zpk_size": 56,
+    "force_lz": false,
+    "raw_fnv1a64": "ac0793e8d3032851",
+    "zpk_fnv1a64": "cd57d95ad421969b",
+    "first_block": "BLOCK_LZ(seqs=1,lit=NeonZ5.StreamMode.raw,tok=NeonZ5.StreamMode.raw,lo=NeonZ5.StreamMode.raw,hi=NeonZ5.StreamMode.raw)"
+  },
+  {
+    "name": "05_rle_offset_3_lz",
+    "description": "Overlapping RLE offset=3 < match_len (1024x 'ABC' = 3072 bytes)",
+    "raw_file": "vectors/05_rle_offset_3_lz.bin",
+    "zpk_file": "vectors/05_rle_offset_3_lz.zpk",
+    "raw_size": 3072,
+    "zpk_size": 43,
+    "force_lz": false,
+    "raw_fnv1a64": "d33e76a048ec0325",
+    "zpk_fnv1a64": "3fe08a55190667ae",
+    "first_block": "BLOCK_LZ(seqs=1,lit=NeonZ5.StreamMode.raw,tok=NeonZ5.StreamMode.raw,lo=NeonZ5.StreamMode.raw,hi=NeonZ5.StreamMode.raw)"
+  },
+  {
+    "name": "06_rle_offset_16_lz",
+    "description": "Overlapping RLE offset=16 < match_len (256x 16-byte pattern = 4096 bytes)",
+    "raw_file": "vectors/06_rle_offset_16_lz.bin",
+    "zpk_file": "vectors/06_rle_offset_16_lz.zpk",
+    "raw_size": 4096,
+    "zpk_size": 57,
+    "force_lz": false,
+    "raw_fnv1a64": "a4b3e70462fc7325",
+    "zpk_fnv1a64": "9aa0905a34779f0b",
+    "first_block": "BLOCK_LZ(seqs=1,lit=NeonZ5.StreamMode.raw,tok=NeonZ5.StreamMode.raw,lo=NeonZ5.StreamMode.raw,hi=NeonZ5.StreamMode.raw)"
+  },
+  {
+    "name": "07_incompressible_random",
+    "description": "4 KiB high-entropy pseudo-random bytes (triggers BLOCK_RAW escape)",
+    "raw_file": "vectors/07_incompressible_random.bin",
+    "zpk_file": "vectors/07_incompressible_random.zpk",
+    "raw_size": 4096,
+    "zpk_size": 4115,
+    "force_lz": false,
+    "raw_fnv1a64": "98bca8eb5107d2b5",
+    "zpk_fnv1a64": "d27e55310119879e",
+    "first_block": "BLOCK_RAW"
+  },
+  {
+    "name": "08_random_force_lz",
+    "description": "512B random bytes forced through BLOCK_LZ (non-vacuous LZ path check)",
+    "raw_file": "vectors/08_random_force_lz.bin",
+    "zpk_file": "vectors/08_random_force_lz.zpk",
+    "raw_size": 512,
+    "zpk_size": 546,
+    "force_lz": true,
+    "raw_fnv1a64": "ecda850b75e1a1ad",
+    "zpk_fnv1a64": "892bacefbf680e96",
+    "first_block": "BLOCK_LZ(seqs=0,lit=NeonZ5.StreamMode.raw,tok=NeonZ5.StreamMode.raw,lo=NeonZ5.StreamMode.raw,hi=NeonZ5.StreamMode.raw)"
+  },
+  {
+    "name": "09_text_code_json",
+    "description": "~18 KiB structured JSON + Zen 5 AVX-512 C code (LZ77 + SOA streams)",
+    "raw_file": "vectors/09_text_code_json.bin",
+    "zpk_file": "vectors/09_text_code_json.zpk",
+    "raw_size": 19705,
+    "zpk_size": 863,
+    "force_lz": false,
+    "raw_fnv1a64": "eb17bc1f0f178588",
+    "zpk_fnv1a64": "a4c1c97a1a2d4b38",
+    "first_block": "BLOCK_LZ(seqs=112,lit=NeonZ5.StreamMode.raw,tok=NeonZ5.StreamMode.raw,lo=NeonZ5.StreamMode.raw,hi=NeonZ5.StreamMode.raw)"
+  },
+  {
+    "name": "10_rans32_skewed_literals",
+    "description": "16 KiB skewed ASCII/DNA data (triggers 32-way AVX-512 RANS32 literal stream)",
+    "raw_file": "vectors/10_rans32_skewed_literals.bin",
+    "zpk_file": "vectors/10_rans32_skewed_literals.zpk",
+    "raw_size": 16384,
+    "zpk_size": 8022,
+    "force_lz": false,
+    "raw_fnv1a64": "1184118d929eaed0",
+    "zpk_fnv1a64": "9c6bfe0fd556090d",
+    "first_block": "BLOCK_LZ(seqs=3222,lit=NeonZ5.StreamMode.rans32,tok=NeonZ5.StreamMode.rans32,lo=NeonZ5.StreamMode.raw,hi=NeonZ5.StreamMode.rans32)"
+  },
+  {
+    "name": "11_short_offset_rle_hi",
+    "description": "Structured records with local matches (triggers off_hi = StreamMode.rle)",
+    "raw_file": "vectors/11_short_offset_rle_hi.bin",
+    "zpk_file": "vectors/11_short_offset_rle_hi.zpk",
+    "raw_size": 2400,
+    "zpk_size": 1311,
+    "force_lz": false,
+    "raw_fnv1a64": "b3e449a357b26945",
+    "zpk_fnv1a64": "42167208ca3c49f7",
+    "first_block": "BLOCK_LZ(seqs=200,lit=NeonZ5.StreamMode.raw,tok=NeonZ5.StreamMode.rans16,lo=NeonZ5.StreamMode.rle,hi=NeonZ5.StreamMode.rle)"
+  },
+  {
+    "name": "12_multi_block_150k",
+    "description": "~150 KiB multi-block (3 blocks: text/code + random + periodic RLE)",
+    "raw_file": "vectors/12_multi_block_150k.bin",
+    "zpk_file": "vectors/12_multi_block_150k.zpk",
+    "raw_size": 158335,
+    "zpk_size": 35007,
+    "force_lz": false,
+    "raw_fnv1a64": "8df4978316e7c6bb",
+    "zpk_fnv1a64": "ddbcc4fd5e0e82e5",
+    "first_block": "BLOCK_LZ(seqs=224,lit=NeonZ5.StreamMode.rans16,tok=NeonZ5.StreamMode.raw,lo=NeonZ5.StreamMode.raw,hi=NeonZ5.StreamMode.rans16)"
+  }
+  ]
+}

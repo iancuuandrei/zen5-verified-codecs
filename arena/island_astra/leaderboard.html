@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AS64 and reference codecs on CPU 0</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:var(--foreground,#243044);font:14px/1.45 var(--font-sans,system-ui,sans-serif);font-variant-numeric:tabular-nums}
+.controls{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.group{display:flex;padding:3px;gap:2px;background:var(--secondary,#edf1f6);border-radius:var(--radius,8px)}
+button{cursor:pointer;background:transparent;color:inherit;font:inherit;font-size:12px;padding:5px 10px;border:1px solid transparent;border-radius:calc(var(--radius,8px) - 2px)}
+button[aria-pressed=true]{background:var(--card,#fff);border-color:var(--border,#d3d9e3);font-weight:600}
+button:focus-visible{outline:2px solid var(--ring,#1880bc)}
+.grid{display:grid;grid-template-columns:89px minmax(30px,1fr) 83px 52px;gap:12px;align-items:center}
+.head{font-size:11px;color:var(--muted-foreground,#586478);padding-bottom:8px;border-bottom:1px solid var(--border,#d3d9e3)}
+.item{height:34px;font-size:13px}
+.head span:nth-last-child(-n+2),.item span:nth-last-child(-n+2){text-align:right}
+.track{height:11px;background:var(--secondary,#edf1f6);border-radius:2px;overflow:hidden}
+.ink{display:block;height:100%;background:var(--chart-3,#8393a8);border-radius:2px}
+.own .ink{background:var(--chart-1,#107e69)}
+.own .name,.own .speed,.own .ratio{font-weight:650}
+.foot{padding-top:10px;margin-top:8px;border-top:1px solid var(--border,#d3d9e3);font-size:12px;color:var(--muted-foreground,#586478)}
+@media(max-width:480px){.grid{grid-template-columns:72px minmax(22px,1fr) 66px 41px;gap:6px}.item{font-size:12px}.group{padding:2px}button{padding:4px 7px}.head{font-size:10px}.controls{margin-bottom:10px}}
+</style></head>
+<body><main>
+<div class="controls">
+<div class="group" role="group" aria-label="Corpus"><button data-set="silesia" aria-pressed="true">Silesia</button><button data-set="holdout_sealed" aria-pressed="false">Sealed holdout</button></div>
+<div class="group" role="group" aria-label="Rank by"><button data-sort="speed" aria-pressed="true">Decode speed</button><button data-sort="ratio" aria-pressed="false">Ratio</button></div>
+</div>
+<div class="grid head"><span>Codec · level</span><span id="what"></span><span>MB/s</span><span>Ratio</span></div>
+<div id="items" aria-live="polite"></div>
+<div class="foot" id="foot"></div>
+</main>
+<script>
+const data={"silesia":[{"name":"AS64 1","own":true,"speed":2392.355770452366,"ratio":2.140143933469736,"low":2035.846038596879,"high":2520.238085017188,"packed":99030059},{"name":"AS64 3","own":true,"speed":2744.474929893955,"ratio":2.439525261105713,"low":2344.056203310247,"high":2870.756936201043,"packed":86876977},{"name":"AS64 6","own":true,"speed":2576.678084091208,"ratio":2.568393975903907,"low":2198.24630339703,"high":2647.506406761092,"packed":82517940},{"name":"misa77 1","own":false,"speed":2118.325578048187,"ratio":2.139212470410382,"low":2103.019972393634,"high":2149.226651473315,"packed":99073179},{"name":"misa77 3","own":false,"speed":2301.384036483946,"ratio":2.347593484559213,"low":2194.478142839865,"high":2415.14729819283,"packed":90279080},{"name":"misa77 6","own":false,"speed":1715.906985332986,"ratio":3.091904643819798,"low":1628.59125835452,"high":1827.930411842709,"packed":68546286},{"name":"zstd 1","own":false,"speed":559.9813656061189,"ratio":2.894170690957361,"low":539.9745226318332,"high":592.2915612500187,"packed":73229468},{"name":"lz4 1","own":false,"speed":1531.25208621309,"ratio":2.113115636496449,"low":1530.618147031829,"high":1632.149208362285,"packed":100296726},{"name":"lz4 9","own":false,"speed":1902.727286153059,"ratio":2.721004736125736,"low":1870.01056041585,"high":1932.932695979908,"packed":77889824}],"holdout_sealed":[{"name":"AS64 1","own":true,"speed":3741.676765371729,"ratio":1.630306704426995,"low":3621.146795944906,"high":3801.255931664086,"packed":26108883},{"name":"AS64 3","own":true,"speed":2104.003408283406,"ratio":1.823732458317382,"low":1936.87621320711,"high":2174.457989405686,"packed":23339765},{"name":"AS64 6","own":true,"speed":1979.082133921303,"ratio":1.965919842746686,"low":1909.666174072795,"high":2007.395894734901,"packed":21651690},{"name":"misa77 1","own":false,"speed":1549.753866294016,"ratio":1.665172090916222,"low":1538.207328316759,"high":1621.313895615243,"packed":25562215},{"name":"misa77 3","own":false,"speed":1626.571970295502,"ratio":1.748691197773007,"low":1406.176587660587,"high":1723.952286212415,"packed":24341340},{"name":"misa77 6","own":false,"speed":903.250855261505,"ratio":2.191394623311477,"low":696.4604848157071,"high":933.3018779226607,"packed":19423926},{"name":"zstd 1","own":false,"speed":647.4175082567033,"ratio":2.152682867596675,"low":633.4152584678943,"high":648.5263141359704,"packed":19773227},{"name":"lz4 1","own":false,"speed":1483.891860957594,"ratio":1.628394708873787,"low":1465.580075913872,"high":1538.8472324132,"packed":26139539},{"name":"lz4 9","own":false,"speed":1213.346625975765,"ratio":2.038945301804521,"low":1200.16806390026,"high":1243.988344957689,"packed":20876228}]};
+let corpus='silesia',field='speed';
+function number(v){return v.toLocaleString('en-US',{maximumFractionDigits:1,minimumFractionDigits:1})}
+function draw(){
+ const rows=data[corpus].slice().sort((a,b)=>b[field]-a[field]);
+ const scale=field==='speed'?Math.ceil(rows[0].speed/500)*500:Math.ceil(rows[0].ratio*2)/2;
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.set===corpus||b.dataset.sort===field)));
+ document.querySelector('#what').textContent=field==='speed'?'Median decode':'Compression';
+ const items=document.querySelector('#items');
+ items.replaceChildren();
+ for(const r of rows){
+   const el=document.createElement('div');
+   el.className='item grid'+(r.own?' own':'');
+   el.title='Five decode passes, '+number(r.low)+' to '+number(r.high)+' MB/s. Packed '+r.packed.toLocaleString('en-US')+' bytes.';
+   el.innerHTML='<span class="name">'+r.name+'</span><div class="track" aria-hidden="true"><i class="ink" style="width:'+(100*r[field]/scale)+'%"></i></div><span class="speed">'+number(r.speed)+'</span><span class="ratio">'+r.ratio.toFixed(3)+'×</span>';
+   items.appendChild(el);
+ }
+ document.querySelector('#foot').textContent='Signed CPU 0 runs · '+(corpus==='silesia'?'12 files, 211.94 MB':'7 files, 42.57 MB')+' · Five decode passes · Bars start at zero.';
+}
+document.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+ if (b.dataset.set) corpus=b.dataset.set;
+ if (b.dataset.sort) field=b.dataset.sort;
+ draw();
+}));
+draw();
+</script></body></html>

@@ -1,0 +1,151 @@
+{
+  "island": "island_neon",
+  "codec": "NeonZ5",
+  "format": "Z5PK",
+  "version": 1,
+  "generation": 1,
+  "compiler": "clang++ 21.1.8 (-std=c++20 -O3 -march=native -fPIC -shared)",
+  "artifacts": {
+    "source": "neonz5_avx512.cpp",
+    "source_sha256": "e711fb3e517694cf18c283707d3115a5712921b02e606f8c08e552680613f0b4",
+    "shared_lib": "neonz5_neon.so",
+    "shared_lib_sha256": "18e1adc0a3cc0928122ca60f4195be24d67a5a02c6bac23807dd4c78dcd1191b"
+  },
+  "formal_verification": {
+    "lean_golden_vectors_passed": 12,
+    "lean_golden_vectors_total": 12,
+    "cpp_to_lean_crosscheck_passed": 33,
+    "cpp_to_lean_crosscheck_total": 33,
+    "explicit_negatives_rejected": 11,
+    "explicit_negatives_total": 11,
+    "referee_total_mutations": 627,
+    "referee_mutations_rejected": 556,
+    "referee_failed_cases": 0
+  },
+  "referee_verified_reports": {
+    "L1": {
+      "report_file": "report_L1.json",
+      "report_sha256": "b322616d2c7419bd916c7e9c1a10218c81b0af572f0bead503de3024ae1bb4fa",
+      "public_key_sha256": "3dfcdf81d8a4644798abed4d50a7d265762627778a67c50f3a46dc7153558d9a",
+      "verify_py": "OK",
+      "silesia": {
+        "original_bytes": 211938580,
+        "compressed_bytes": 93779160,
+        "ratio": 2.259975243966783,
+        "decode_median_MB_s": 369.7936114356375,
+        "decode_min_MB_s": 349.8179595815898,
+        "decode_max_MB_s": 406.6878872278594,
+        "decode_iqr_MB_s": 36.96429521051624,
+        "mutations": 132,
+        "rejected": 113,
+        "failed_cases": 0
+      },
+      "holdout_sealed": {
+        "original_bytes": 42565487,
+        "compressed_bytes": 24306884,
+        "ratio": 1.751170038907496,
+        "decode_median_MB_s": 240.2527718102064,
+        "decode_min_MB_s": 173.4715484260858,
+        "decode_max_MB_s": 313.2027583542946,
+        "decode_iqr_MB_s": 64.83038945827337,
+        "mutations": 77,
+        "rejected": 63,
+        "failed_cases": 0
+      }
+    },
+    "L3": {
+      "report_file": "report_L3.json",
+      "report_sha256": "70eeecd8ff70cbf79194aa94959946b0e314aaef60ece3e9afa6cd660bd85b89",
+      "public_key_sha256": "04cc9b076c8c23fb9cd168de2f813de544dda338e28acdda930d5c09fe40aa4a",
+      "verify_py": "OK",
+      "silesia": {
+        "original_bytes": 211938580,
+        "compressed_bytes": 73561339,
+        "ratio": 2.881113678477223,
+        "decode_median_MB_s": 148.8823434231683,
+        "decode_min_MB_s": 134.3048685887953,
+        "decode_max_MB_s": 174.0855897232479,
+        "decode_iqr_MB_s": 13.86103793925867,
+        "mutations": 132,
+        "rejected": 119,
+        "failed_cases": 0
+      },
+      "holdout_sealed": {
+        "original_bytes": 42565487,
+        "compressed_bytes": 17782972,
+        "ratio": 2.393609290955415,
+        "decode_median_MB_s": 227.5531928571301,
+        "decode_min_MB_s": 163.3262698583469,
+        "decode_max_MB_s": 276.1672373354732,
+        "decode_iqr_MB_s": 44.38354544812125,
+        "mutations": 77,
+        "rejected": 70,
+        "failed_cases": 0
+      }
+    },
+    "L6": {
+      "report_file": "report_L6.json",
+      "report_sha256": "5c05441a52ed722374028c675256ca3d886eb4c81e83de096903bb23870df7e6",
+      "public_key_sha256": "01490dc977fc9fdd6516d90f82f2530732ef2030c48c6c5a6f2aba2c1cd45f0f",
+      "verify_py": "OK",
+      "silesia": {
+        "original_bytes": 211938580,
+        "compressed_bytes": 69541792,
+        "ratio": 3.04764335092199,
+        "decode_median_MB_s": 134.8356219174185,
+        "decode_min_MB_s": 122.6708907409701,
+        "decode_max_MB_s": 140.098364173993,
+        "decode_iqr_MB_s": 6.428594236940199,
+        "mutations": 132,
+        "rejected": 123,
+        "failed_cases": 0
+      },
+      "holdout_sealed": {
+        "original_bytes": 42565487,
+        "compressed_bytes": 15882996,
+        "ratio": 2.679940673661317,
+        "decode_median_MB_s": 113.3602122372911,
+        "decode_min_MB_s": 68.69302471814484,
+        "decode_max_MB_s": 121.6894129303601,
+        "decode_iqr_MB_s": 28.38505080785568,
+        "mutations": 77,
+        "rejected": 68,
+        "failed_cases": 0
+      }
+    }
+  },
+  "interleaved_cpu0_ab_4files": {
+    "files": ["dickens", "samba", "x-ray", "xml"],
+    "original_bytes": 45618366,
+    "measured_clock_ghz": 0.65,
+    "note": "Same-clock interleaved 5-pass CPU-0 A/B comparison removing thermal/power throttling bias.",
+    "results": {
+      "NeonZ5-L1":  {"ratio": 2.0214, "encode_MB_s": 34.1,  "decode_median_MB_s": 794.1,  "decode_max_MB_s": 945.7},
+      "NeonZ5-L3":  {"ratio": 2.6544, "encode_MB_s": 2.7,   "decode_median_MB_s": 337.5,  "decode_max_MB_s": 472.7},
+      "NeonZ5-L6":  {"ratio": 2.8364, "encode_MB_s": 1.0,   "decode_median_MB_s": 325.6,  "decode_max_MB_s": 382.8},
+      "misa77-L3":  {"ratio": 2.0946, "encode_MB_s": 27.8,  "decode_median_MB_s": 1772.7, "decode_max_MB_s": 3172.5},
+      "misa77-L11": {"ratio": 3.4175, "encode_MB_s": 8.2,   "decode_median_MB_s": 408.1,  "decode_max_MB_s": 555.8},
+      "zstd-L1":    {"ratio": 2.6500, "encode_MB_s": 73.2,  "decode_median_MB_s": 269.4,  "decode_max_MB_s": 344.5},
+      "zstd-L3":    {"ratio": 2.9740, "encode_MB_s": 25.9,  "decode_median_MB_s": 209.5,  "decode_max_MB_s": 290.9},
+      "zstd-L11":   {"ratio": 3.4359, "encode_MB_s": 6.0,   "decode_median_MB_s": 170.4,  "decode_max_MB_s": 226.7},
+      "lz4-L1":     {"ratio": 1.9340, "encode_MB_s": 144.7, "decode_median_MB_s": 821.8,  "decode_max_MB_s": 1488.8},
+      "lz4-L9":     {"ratio": 2.4635, "encode_MB_s": 5.5,   "decode_median_MB_s": 949.3,  "decode_max_MB_s": 999.1}
+    },
+    "relative_decode_speedups": {
+      "NeonZ5-L1_vs_lz4-L1": 0.966,
+      "NeonZ5-L3_vs_zstd-L1": 1.253,
+      "NeonZ5-L3_vs_zstd-L3": 1.611,
+      "NeonZ5-L3_vs_zstd-L11": 1.981,
+      "NeonZ5-L6_vs_zstd-L3": 1.554,
+      "NeonZ5-L6_vs_zstd-L11": 1.911,
+      "NeonZ5-L6_vs_misa77-L11": 0.798
+    }
+  },
+  "highlights": [
+    "Sealed Holdout L6 ratio 2.6799x BEATS zstd -11 (2.6279x, +314 KiB smaller), zstd -3 (2.2827x), and misa77 -6 (2.1914x) with strictly 64 KiB independent blocks.",
+    "Sealed Holdout L3 ratio 2.3936x BEATS zstd -3 (2.2827x), misa77 -6 (2.1914x), and zstd -1 (2.1527x).",
+    "Sealed Holdout L1 ratio 1.7512x BEATS misa77 -3 (1.7487x) and lz4 -1 (1.6284x) with zero rANS.",
+    "Same-clock interleaved A/B shows NeonZ5-L6 decodes 1.91x faster than zstd -11 and 1.55x faster than zstd -3; NeonZ5-L3 decodes 1.98x faster than zstd -11 and 1.61x faster than zstd -3.",
+    "100% bidirectional bit-exact Lean 4 formal verification (12/12 golden vectors + 33/33 C++->Lean cross-check) and 0/627 failures across all guard-paged referee mutations."
+  ]
+}

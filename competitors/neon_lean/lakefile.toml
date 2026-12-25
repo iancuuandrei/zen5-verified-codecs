@@ -1,0 +1,10 @@
+name = "neon_z5"
+version = "0.1.0"
+defaultTargets = ["NeonZ5", "gen_vectors"]
+
+[[lean_lib]]
+name = "NeonZ5"
+
+[[lean_exe]]
+name = "gen_vectors"
+root = "NeonZ5.Vectors"

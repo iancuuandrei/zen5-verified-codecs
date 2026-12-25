@@ -1,0 +1,64 @@
+# Build artifacts, caches, and compiled binaries
+.lake/
+**/.lake/
+**/tmp/
+**/__pycache__/
+*.pyc
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+*.log
+*.zpk
+*.bin
+
+# Compiled ELF binaries without extensions
+bench/referee/referee
+arena/island_neon/bench2
+arena/island_neon/bench3
+arena/island_neon/bench4
+arena/island_neon/bench_ab
+arena/island_neon/bench_cg
+arena/island_neon/bench_clang
+arena/island_neon/bench_exec_v2
+arena/island_neon/bench_exec_v3
+arena/island_neon/bench_gpp
+arena/island_neon/bench_interleaved_4
+arena/island_neon/bench_interleaved_silesia
+arena/island_neon/crosscheck
+arena/island_neon/diag_dickens
+arena/island_neon/profile_phases
+arena/island_neon/test_neon
+arena/island_astra/checks
+arena/island_astra/profile_stats
+arena/island_neon_zpk1_turbo/test_golden
+arena/island_neon_zpk1_turbo/zpk1_encode_file
+
+# Raw corpora, sealed holdout, and third-party vendor checkouts
+bench/corpora/silesia/
+bench/corpora/holdout_sealed/
+bench/corpora/sources/
+bench/corpora/*.zip
+bench/third_party/
+bench/tmp/
+lean/golden/
+
+# Keep small Lean/JSON golden manifests, exclude large raw fixtures
+competitors/neon_lean/golden/
+competitors/astra_lean/golden/
+
+# Excluded cancelled/unpolished WIP islands
+arena/island_opus/
+arena/island_opus_as64_evolve/
+arena/island_opus_neonz5_evolve/
+arena/island_opus_zpk2_lean_avx512/
+arena/island_neon_as64_turbo/
+arena/moonshot_neon_hyperz5/
+
+# Never commit private keys
+*.key
+*private*.pem
+!*pub.pem

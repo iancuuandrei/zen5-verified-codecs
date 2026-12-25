@@ -1,0 +1,467 @@
+{
+  "codec_sha256": "2634480a87b3fa5a5f6261c2414f82224451f6c745ffe3020e26480d9079dd49",
+  "golden_sha256": "7b20595a36c79ab0f243b1d90ee9ce5b92fa689cd32b2b31ec7470536669301f",
+  "decoded": 19,
+  "malformed_rejected": 25,
+  "emitted": [
+    {
+      "file": "L1_empty.as64",
+      "frame_bytes": 8,
+      "level": 1,
+      "plain": "vectors/empty.bin",
+      "sha256": "53b1648fdc63344fa4eb41be0bf5db2c3eb38a63bb0fce3bc871c5b0b278f6cd",
+      "reference_identical": true
+    },
+    {
+      "file": "L3_empty.as64",
+      "frame_bytes": 8,
+      "level": 3,
+      "plain": "vectors/empty.bin",
+      "sha256": "53b1648fdc63344fa4eb41be0bf5db2c3eb38a63bb0fce3bc871c5b0b278f6cd",
+      "reference_identical": true
+    },
+    {
+      "file": "L6_empty.as64",
+      "frame_bytes": 8,
+      "level": 6,
+      "plain": "vectors/empty.bin",
+      "sha256": "53b1648fdc63344fa4eb41be0bf5db2c3eb38a63bb0fce3bc871c5b0b278f6cd",
+      "reference_identical": true
+    },
+    {
+      "file": "L1_one_ff.as64",
+      "frame_bytes": 13,
+      "level": 1,
+      "plain": "vectors/one_ff.bin",
+      "sha256": "14d3572808decc808da132fd66f8357c8e866504de95491f1d9d40b4d0943b5f",
+      "reference_identical": true
+    },
+    {
+      "file": "L3_one_ff.as64",
+      "frame_bytes": 13,
+      "level": 3,
+      "plain": "vectors/one_ff.bin",
+      "sha256": "14d3572808decc808da132fd66f8357c8e866504de95491f1d9d40b4d0943b5f",
+      "reference_identical": true
+    },
+    {
+      "file": "L6_one_ff.as64",
+      "frame_bytes": 13,
+      "level": 6,
+      "plain": "vectors/one_ff.bin",
+      "sha256": "14d3572808decc808da132fd66f8357c8e866504de95491f1d9d40b4d0943b5f",
+      "reference_identical": true
+    },
+    {
+      "file": "L1_witness_16.as64",
+      "frame_bytes": 23,
+      "level": 1,
+      "plain": "vectors/witness_16.bin",
+      "sha256": "7b16feba4ff0b1f710793a3c05ccb2be002c3b6b5175d421aba94148b880c7d1",
+      "reference_identical": true
+    },
+    {
+      "file": "L3_witness_16.as64",
+      "frame_bytes": 23,
+      "level": 3,
+      "plain": "vectors/witness_16.bin",
+      "sha256": "7b16feba4ff0b1f710793a3c05ccb2be002c3b6b5175d421aba94148b880c7d1",
+      "reference_identical": true
+    },
+    {
+      "file": "L6_witness_16.as64",
+      "frame_bytes": 23,
+      "level": 6,
+      "plain": "vectors/witness_16.bin",
+      "sha256": "7b16feba4ff0b1f710793a3c05ccb2be002c3b6b5175d421aba94148b880c7d1",
+      "reference_identical": true
+    },
+    {
+      "file": "L1_rle_d1.as64",
+      "frame_bytes": 26,
+      "level": 1,
+      "plain": "vectors/rle_d1.bin",
+      "sha256": "71ecdaf3e6c777ad9d986a88c21424ddf7865cd811e49e52683226db1a79e9cf",
+      "reference_identical": true
+    },
+    {
+      "file": "L3_rle_d1.as64",
+      "frame_bytes": 26,
+      "level": 3,
+      "plain": "vectors/rle_d1.bin",
+      "sha256": "71ecdaf3e6c777ad9d986a88c21424ddf7865cd811e49e52683226db1a79e9cf",
+      "reference_identical": true
+    },
+    {
+      "file": "L6_rle_d1.as64",
+      "frame_bytes": 26,
+      "level": 6,
+      "plain": "vectors/rle_d1.bin",
+      "sha256": "71ecdaf3e6c777ad9d986a88c21424ddf7865cd811e49e52683226db1a79e9cf",
+      "reference_identical": true
+    },
+    {
+      "file": "L1_rle_d3.as64",
+      "frame_bytes": 28,
+      "level": 1,
+      "plain": "vectors/rle_d3.bin",
+      "sha256": "d09de442d685958a07078e0551950743adebf5434e488d3f7e90b93c968163d5",
+      "reference_identical": true
+    },
+    {
+      "file": "L3_rle_d3.as64",
+      "frame_bytes": 28,
+      "level": 3,
+      "plain": "vectors/rle_d3.bin",
+      "sha256": "d09de442d685958a07078e0551950743adebf5434e488d3f7e90b93c968163d5",
+      "reference_identical": true
+    },
+    {
+      "file": "L6_rle_d3.as64",
+      "frame_bytes": 28,
+      "level": 6,
+      "plain": "vectors/rle_d3.bin",
+      "sha256": "d09de442d685958a07078e0551950743adebf5434e488d3f7e90b93c968163d5",
+      "reference_identical": true
+    },
+    {
+      "file": "L1_rle_d16.as64",
+      "frame_bytes": 42,
+      "level": 1,
+      "plain": "vectors/rle_d16.bin",
+      "sha256": "aa1973dc6ff7416a9bb39affae8000279cb7920d1908b30db2bf07eba93553a9",
+      "reference_identical": true
+    },
+    {
+      "file": "L3_rle_d16.as64",
+      "frame_bytes": 42,
+      "level": 3,
+      "plain": "vectors/rle_d16.bin",
+      "sha256": "aa1973dc6ff7416a9bb39affae8000279cb7920d1908b30db2bf07eba93553a9",
+      "reference_identical": true
+    },
+    {
+      "file": "L6_rle_d16.as64",
+      "frame_bytes": 42,
+      "level": 6,
+      "plain": "vectors/rle_d16.bin",
+      "sha256": "aa1973dc6ff7416a9bb39affae8000279cb7920d1908b30db2bf07eba93553a9",
+      "reference_identical": true
+    },
+    {
+      "file": "L1_d256.as64",
+      "frame_bytes": 282,
+      "level": 1,
+      "plain": "vectors/d256.bin",
+      "sha256": "b048bc838e8b05822a9a63e0540eeddd1bc52549b44e8e1089ba5b355ba442e4",
+      "reference_identical": true
+    },
+    {
+      "file": "L3_d256.as64",
+      "frame_bytes": 282,
+      "level": 3,
+      "plain": "vectors/d256.bin",
+      "sha256": "b048bc838e8b05822a9a63e0540eeddd1bc52549b44e8e1089ba5b355ba442e4",
+      "reference_identical": true
+    },
+    {
+      "file": "L6_d256.as64",
+      "frame_bytes": 282,
+      "level": 6,
+      "plain": "vectors/d256.bin",
+      "sha256": "b048bc838e8b05822a9a63e0540eeddd1bc52549b44e8e1089ba5b355ba442e4",
+      "reference_identical": true
+    },
+    {
+      "file": "L1_d257.as64",
+      "frame_bytes": 284,
+      "level": 1,
+      "plain": "vectors/d257.bin",
+      "sha256": "0ef93420db59afbfcecef28d9e5cbe7f66142d9f7160ae5d7f631562e6fba740",
+      "reference_identical": true
+    },
+    {
+      "file": "L3_d257.as64",
+      "frame_bytes": 284,
+      "level": 3,
+      "plain": "vectors/d257.bin",
+      "sha256": "0ef93420db59afbfcecef28d9e5cbe7f66142d9f7160ae5d7f631562e6fba740",
+      "reference_identical": true
+    },
+    {
+      "file": "L6_d257.as64",
+      "frame_bytes": 284,
+      "level": 6,
+      "plain": "vectors/d257.bin",
+      "sha256": "0ef93420db59afbfcecef28d9e5cbe7f66142d9f7160ae5d7f631562e6fba740",
+      "reference_identical": true
+    },
+    {
+      "file": "L1_ll6_ml18.as64",
+      "frame_bytes": 28,
+      "level": 1,
+      "plain": "vectors/ll6_ml18.bin",
+      "sha256": "6e278a5b314e5c2fc3d78155d74aa98890e4e8676dc992e3f2093a9bddd6e957",
+      "reference_identical": true
+    },
+    {
+      "file": "L3_ll6_ml18.as64",
+      "frame_bytes": 28,
+      "level": 3,
+      "plain": "vectors/ll6_ml18.bin",
+      "sha256": "6e278a5b314e5c2fc3d78155d74aa98890e4e8676dc992e3f2093a9bddd6e957",
+      "reference_identical": true
+    },
+    {
+      "file": "L6_ll6_ml18.as64",
+      "frame_bytes": 28,
+      "level": 6,
+      "plain": "vectors/ll6_ml18.bin",
+      "sha256": "6e278a5b314e5c2fc3d78155d74aa98890e4e8676dc992e3f2093a9bddd6e957",
+      "reference_identical": true
+    },
+    {
+      "file": "L1_ll7_ml19.as64",
+      "frame_bytes": 31,
+      "level": 1,
+      "plain": "vectors/ll7_ml19.bin",
+      "sha256": "1788f053a7d5109d4dc7080084bf48ffe01b5cb6b541c89c6c1496f02e35ddd2",
+      "reference_identical": true
+    },
+    {
+      "file": "L3_ll7_ml19.as64",
+      "frame_bytes": 31,
+      "level": 3,
+      "plain": "vectors/ll7_ml19.bin",
+      "sha256": "1788f053a7d5109d4dc7080084bf48ffe01b5cb6b541c89c6c1496f02e35ddd2",
+      "reference_identical": true
+    },
+    {
+      "file": "L6_ll7_ml19.as64",
+      "frame_bytes": 31,
+      "level": 6,
+      "plain": "vectors/ll7_ml19.bin",
+      "sha256": "3a016718e9189e56c41cf740069087cbcf797271899da72e511a739183dc20af",
+      "reference_identical": false
+    },
+    {
+      "file": "L1_ll261_ml273.as64",
+      "frame_bytes": 286,
+      "level": 1,
+      "plain": "vectors/ll261_ml273.bin",
+      "sha256": "8c7e269a480acb003ac135b91114f279af02e4ae494b6b691aa6de25e65b2822",
+      "reference_identical": true
+    },
+    {
+      "file": "L3_ll261_ml273.as64",
+      "frame_bytes": 286,
+      "level": 3,
+      "plain": "vectors/ll261_ml273.bin",
+      "sha256": "8c7e269a480acb003ac135b91114f279af02e4ae494b6b691aa6de25e65b2822",
+      "reference_identical": true
+    },
+    {
+      "file": "L6_ll261_ml273.as64",
+      "frame_bytes": 286,
+      "level": 6,
+      "plain": "vectors/ll261_ml273.bin",
+      "sha256": "8c7e269a480acb003ac135b91114f279af02e4ae494b6b691aa6de25e65b2822",
+      "reference_identical": true
+    },
+    {
+      "file": "L1_ll262_ml274.as64",
+      "frame_bytes": 291,
+      "level": 1,
+      "plain": "vectors/ll262_ml274.bin",
+      "sha256": "e134fb57603de6b8d7ec1e7978a5227db31ddbb2029845c3f8a799b0c93938d2",
+      "reference_identical": true
+    },
+    {
+      "file": "L3_ll262_ml274.as64",
+      "frame_bytes": 291,
+      "level": 3,
+      "plain": "vectors/ll262_ml274.bin",
+      "sha256": "e134fb57603de6b8d7ec1e7978a5227db31ddbb2029845c3f8a799b0c93938d2",
+      "reference_identical": true
+    },
+    {
+      "file": "L6_ll262_ml274.as64",
+      "frame_bytes": 290,
+      "level": 6,
+      "plain": "vectors/ll262_ml274.bin",
+      "sha256": "cabba7d33b4507ab29fe85944337cf8bfc7153a4829d6fa10d3402408c896811",
+      "reference_identical": false
+    },
+    {
+      "file": "L1_d65531.as64",
+      "frame_bytes": 34,
+      "level": 1,
+      "plain": "vectors/d65531.bin",
+      "sha256": "c75a6821922e56c9a3d377ce46c32870061f1bf7ec3a24ec3584d61d70073f16",
+      "reference_identical": false
+    },
+    {
+      "file": "L3_d65531.as64",
+      "frame_bytes": 34,
+      "level": 3,
+      "plain": "vectors/d65531.bin",
+      "sha256": "c75a6821922e56c9a3d377ce46c32870061f1bf7ec3a24ec3584d61d70073f16",
+      "reference_identical": false
+    },
+    {
+      "file": "L6_d65531.as64",
+      "frame_bytes": 33,
+      "level": 6,
+      "plain": "vectors/d65531.bin",
+      "sha256": "95c8c5007df8da2d03bfb0c3c39e18f13a6e4cdb7accfb2152686d7002771887",
+      "reference_identical": true
+    },
+    {
+      "file": "L1_random.as64",
+      "frame_bytes": 65547,
+      "level": 1,
+      "plain": "vectors/random.bin",
+      "sha256": "f8d52faab47211ab49eee38fcff9298a5aea38839e2330716803ff8d445eab8e",
+      "reference_identical": true
+    },
+    {
+      "file": "L3_random.as64",
+      "frame_bytes": 65547,
+      "level": 3,
+      "plain": "vectors/random.bin",
+      "sha256": "f8d52faab47211ab49eee38fcff9298a5aea38839e2330716803ff8d445eab8e",
+      "reference_identical": true
+    },
+    {
+      "file": "L6_random.as64",
+      "frame_bytes": 65547,
+      "level": 6,
+      "plain": "vectors/random.bin",
+      "sha256": "f8d52faab47211ab49eee38fcff9298a5aea38839e2330716803ff8d445eab8e",
+      "reference_identical": true
+    },
+    {
+      "file": "L1_block_plus_one.as64",
+      "frame_bytes": 47,
+      "level": 1,
+      "plain": "vectors/block_plus_one.bin",
+      "sha256": "466de84664bf3fa8eb51075b615a5700aefc745966e7a738de24daee37a9b31a",
+      "reference_identical": true
+    },
+    {
+      "file": "L3_block_plus_one.as64",
+      "frame_bytes": 47,
+      "level": 3,
+      "plain": "vectors/block_plus_one.bin",
+      "sha256": "466de84664bf3fa8eb51075b615a5700aefc745966e7a738de24daee37a9b31a",
+      "reference_identical": true
+    },
+    {
+      "file": "L6_block_plus_one.as64",
+      "frame_bytes": 47,
+      "level": 6,
+      "plain": "vectors/block_plus_one.bin",
+      "sha256": "466de84664bf3fa8eb51075b615a5700aefc745966e7a738de24daee37a9b31a",
+      "reference_identical": true
+    },
+    {
+      "file": "L1_multi.as64",
+      "frame_bytes": 65622,
+      "level": 1,
+      "plain": "vectors/multi.bin",
+      "sha256": "1f07943193c93339e15074abd6b46cf5be4667147568b056790c689b86740706",
+      "reference_identical": true
+    },
+    {
+      "file": "L3_multi.as64",
+      "frame_bytes": 65622,
+      "level": 3,
+      "plain": "vectors/multi.bin",
+      "sha256": "1f07943193c93339e15074abd6b46cf5be4667147568b056790c689b86740706",
+      "reference_identical": true
+    },
+    {
+      "file": "L6_multi.as64",
+      "frame_bytes": 65622,
+      "level": 6,
+      "plain": "vectors/multi.bin",
+      "sha256": "1f07943193c93339e15074abd6b46cf5be4667147568b056790c689b86740706",
+      "reference_identical": true
+    },
+    {
+      "file": "L1_text.as64",
+      "frame_bytes": 515,
+      "level": 1,
+      "plain": "vectors/text.bin",
+      "sha256": "d9d0911f0f32ab782e43652fc0232e136a3c9d109998bf66a4a42ba47fd72643",
+      "reference_identical": false
+    },
+    {
+      "file": "L3_text.as64",
+      "frame_bytes": 489,
+      "level": 3,
+      "plain": "vectors/text.bin",
+      "sha256": "96fe7740f35d94057aba8fe11ee22d9a231082330100302f6d80b252d307c547",
+      "reference_identical": false
+    },
+    {
+      "file": "L6_text.as64",
+      "frame_bytes": 474,
+      "level": 6,
+      "plain": "vectors/text.bin",
+      "sha256": "3db45d6d33c61dae4da764dbefea1b0218dd745e209a59b4e0f26bdcee35e738",
+      "reference_identical": false
+    },
+    {
+      "file": "L1_code.as64",
+      "frame_bytes": 4312,
+      "level": 1,
+      "plain": "vectors/code.bin",
+      "sha256": "f06e1e57c991ff244ec2b5fa967ac17ade3c08b571baa6c67047fed7b78ff600",
+      "reference_identical": false
+    },
+    {
+      "file": "L3_code.as64",
+      "frame_bytes": 3788,
+      "level": 3,
+      "plain": "vectors/code.bin",
+      "sha256": "d370cca8026572d10add3d5bef88ff284d4c6713716350a46a72bcdf1850658e",
+      "reference_identical": false
+    },
+    {
+      "file": "L6_code.as64",
+      "frame_bytes": 3492,
+      "level": 6,
+      "plain": "vectors/code.bin",
+      "sha256": "36a2877e3e80d992e14aa9f8a34482bbc70c96c6089d008dfa46818905d1dec6",
+      "reference_identical": false
+    },
+    {
+      "file": "L1_many_commands.as64",
+      "frame_bytes": 9647,
+      "level": 1,
+      "plain": "vectors/many_commands.bin",
+      "sha256": "af66cced8a466e4fd546fe4bf5fe299e5dd6a444e82dc533f3f5c46e0ec037cb",
+      "reference_identical": false
+    },
+    {
+      "file": "L3_many_commands.as64",
+      "frame_bytes": 9644,
+      "level": 3,
+      "plain": "vectors/many_commands.bin",
+      "sha256": "14680976ec691195864d60bfc901e0c81330f6b6b7cce86b2f0e159aff1a3b43",
+      "reference_identical": false
+    },
+    {
+      "file": "L6_many_commands.as64",
+      "frame_bytes": 9642,
+      "level": 6,
+      "plain": "vectors/many_commands.bin",
+      "sha256": "977c2f59fdc53af25ad6bc9a525b5bd3313caa056e3d3073a8e00f1cfb25804a",
+      "reference_identical": false
+    }
+  ],
+  "lean_decoded": 57,
+  "lean_version": "leanprover/lean4:v4.37.1",
+  "check_exe_sha256": "a80a3ad098ddbf6e5f6017cd8764226f0828749496387efcd7d2186b354e81bf"
+}

@@ -1,0 +1,19 @@
+name = "zenpack"
+version = "1.0.0"
+defaultTargets = ["ZenPack", "zpk_vectors", "zpk_ref"]
+
+# No dependencies: Lean core only (no Mathlib, no Batteries).
+
+[[lean_lib]]
+name = "ZenPack"
+globs = ["ZenPack.Format", "ZenPack.Rans", "ZenPack.Codec", "ZenPack.Util", "ZenPack.Proof", "ZenPack.Audit"]
+
+# Deterministic golden-vector generator.
+[[lean_exe]]
+name = "zpk_vectors"
+root = "ZenPack.VectorGen"
+
+# The verified reference codec as a command line tool (differential-test oracle).
+[[lean_exe]]
+name = "zpk_ref"
+root = "ZenPack.Cli"

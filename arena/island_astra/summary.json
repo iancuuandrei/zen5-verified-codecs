@@ -1,0 +1,790 @@
+{
+  "codec": "AS64",
+  "island": "Astra",
+  "generation": 1,
+  "platform": "AMD Ryzen 9 9955HX, WSL2 Ubuntu",
+  "source_sha256": "1b30c8844b391e257c9b12ce47729379e5a2e88525f114ff3a3ce99604bbc8e5",
+  "candidate_sha256": "2634480a87b3fa5a5f6261c2414f82224451f6c745ffe3020e26480d9079dd49",
+  "build": "g++ -std=c++20 -O3 -march=native -fPIC -shared as64_avx512.cpp -o as64_astra.so",
+  "compiler": "g++ 15.2.0, znver5",
+  "opcodes_in_disassembly": {
+    "vgf2p8affineqb": 1,
+    "vpexpandb": 3,
+    "vpcompressb": 1,
+    "vpermb": 2
+  },
+  "protocol": {
+    "cpu": 0,
+    "passes": 5,
+    "suite": "all",
+    "seal_sha256": "1df77a00a55dfa5a82b22a55443b8bef0b45b1f1ba57d1a214c6af7dee867ec7",
+    "decode": "Signed referee v1, wall time from parent GO to reply. Median of five aggregate passes.",
+    "encode": "Unsigned steady_clock duration inside codec_encode. One encode per file. Throughput is total source bytes times 1000 divided by summed nanoseconds. Size and order checked against signed records.",
+    "baselines": "Published direct ctypes calls. Three encode rounds, fifteen timed decode passes. Medians from baselines_zen5.json checked against raw observations.",
+    "units": "Decimal MB/s, original bytes. Ratio is original bytes divided by packed bytes."
+  },
+  "levels": {
+    "1": {
+      "report": "report_L1.json",
+      "report_sha256": "06a28f293840def5aa0046fe75f11bf931ba038dd7ae039050be2c3bdd238c11",
+      "public_key_sha256": "a5908e9b95dfa367a2f9d0b0590200399b525e531274c766ec60494bd6800c7d",
+      "candidate_sha256": "2634480a87b3fa5a5f6261c2414f82224451f6c745ffe3020e26480d9079dd49",
+      "referee_sha256": "c37030ab224695ae58a53ccb437a25463835fa59be50a920d274f95fe5145323",
+      "started_unix": 1798190237,
+      "finished_unix": 1798190255,
+      "signature_verified": true,
+      "level": 1,
+      "summary": {
+        "holdout_sealed": {
+          "files": 7,
+          "original_bytes": 42565487,
+          "compressed_bytes": 26108883,
+          "ratio": 1.630306704426995,
+          "decode_MB_s": [
+            3621.146795944906,
+            3741.676765371729,
+            3801.255931664086,
+            3737.401899261554,
+            3772.509343644948
+          ],
+          "median_MB_s": 3741.676765371729,
+          "min_MB_s": 3621.146795944906,
+          "max_MB_s": 3801.255931664086,
+          "iqr_MB_s": 35.10744438339361,
+          "mutations": 77,
+          "rejected": 65,
+          "accepted_changed": 11,
+          "accepted_identical": 1,
+          "failed_cases": 0,
+          "decode_median_MB_s": 3741.676765371729,
+          "encode_ns_by_file_in_report_order": [
+            4182467,
+            590900,
+            1513138,
+            7310366,
+            17960151,
+            3090087,
+            29788834
+          ],
+          "encode_ns": 64435943,
+          "encode_MB_s": 660.5860800392104
+        },
+        "silesia": {
+          "files": 12,
+          "original_bytes": 211938580,
+          "compressed_bytes": 99030059,
+          "ratio": 2.140143933469736,
+          "decode_MB_s": [
+            2392.355770452366,
+            2509.870438942498,
+            2520.238085017188,
+            2035.846038596879,
+            2306.841944871703
+          ],
+          "median_MB_s": 2392.355770452366,
+          "min_MB_s": 2035.846038596879,
+          "max_MB_s": 2520.238085017188,
+          "iqr_MB_s": 203.0284940707957,
+          "mutations": 132,
+          "rejected": 109,
+          "accepted_changed": 23,
+          "accepted_identical": 0,
+          "failed_cases": 0,
+          "decode_median_MB_s": 2392.355770452366,
+          "encode_ns_by_file_in_report_order": [
+            51646641,
+            154453578,
+            28364051,
+            59702319,
+            20805073,
+            30914715,
+            35021979,
+            61551503,
+            22559840,
+            177240989,
+            4863739,
+            5908999
+          ],
+          "encode_ns": 653033426,
+          "encode_MB_s": 324.5447653394698
+        }
+      },
+      "encode_log": "report_L1.log",
+      "encode_log_sha256": "1199c6f2f39d9f92d0c3c6e456b027a0725d749d25032f7b31c107c65d800d8b"
+    },
+    "3": {
+      "report": "report_L3.json",
+      "report_sha256": "3d46d7496be544b82d565257d76acc506beba0f3de6672f57deae370d61c9a38",
+      "public_key_sha256": "f76730a978fd11bf4ed6ba4bea1dccf06f63bc9030c7941a0937a668a9aad671",
+      "candidate_sha256": "2634480a87b3fa5a5f6261c2414f82224451f6c745ffe3020e26480d9079dd49",
+      "referee_sha256": "c37030ab224695ae58a53ccb437a25463835fa59be50a920d274f95fe5145323",
+      "started_unix": 1798190259,
+      "finished_unix": 1798190287,
+      "signature_verified": true,
+      "level": 3,
+      "summary": {
+        "holdout_sealed": {
+          "files": 7,
+          "original_bytes": 42565487,
+          "compressed_bytes": 23339765,
+          "ratio": 1.823732458317382,
+          "decode_MB_s": [
+            2174.457989405686,
+            2067.77517709115,
+            2104.003408283406,
+            2122.720040741396,
+            1936.87621320711
+          ],
+          "median_MB_s": 2104.003408283406,
+          "min_MB_s": 1936.87621320711,
+          "max_MB_s": 2174.457989405686,
+          "iqr_MB_s": 54.94486365024659,
+          "mutations": 77,
+          "rejected": 62,
+          "accepted_changed": 14,
+          "accepted_identical": 1,
+          "failed_cases": 0,
+          "decode_median_MB_s": 2104.003408283406,
+          "encode_ns_by_file_in_report_order": [
+            120235080,
+            48376491,
+            86966179,
+            117985896,
+            345874470,
+            71393667,
+            696780611
+          ],
+          "encode_ns": 1487612394,
+          "encode_MB_s": 28.61329145392963
+        },
+        "silesia": {
+          "files": 12,
+          "original_bytes": 211938580,
+          "compressed_bytes": 86876977,
+          "ratio": 2.439525261105713,
+          "decode_MB_s": [
+            2766.820784516833,
+            2344.056203310247,
+            2744.474929893955,
+            2870.756936201043,
+            2720.223905422133
+          ],
+          "median_MB_s": 2744.474929893955,
+          "min_MB_s": 2344.056203310247,
+          "max_MB_s": 2870.756936201043,
+          "iqr_MB_s": 46.5968790947004,
+          "mutations": 132,
+          "rejected": 115,
+          "accepted_changed": 17,
+          "accepted_identical": 0,
+          "failed_cases": 0,
+          "decode_median_MB_s": 2744.474929893955,
+          "encode_ns_by_file_in_report_order": [
+            544798182,
+            1690291698,
+            364168065,
+            546949243,
+            196156756,
+            178819504,
+            468667941,
+            556752516,
+            242454551,
+            1536501679,
+            168178231,
+            97852815
+          ],
+          "encode_ns": 6591591181,
+          "encode_MB_s": 32.15287085930095
+        }
+      },
+      "encode_log": "report_L3.log",
+      "encode_log_sha256": "e01841133004c5207d27cfab051fe81051548a4e5d368e5514dbe20f905c73a3"
+    },
+    "6": {
+      "report": "report_L6.json",
+      "report_sha256": "4f985a2f6e4ca86e74ec3c50a22eee0dc878818e8f7a150bb3c539c4e2056acb",
+      "public_key_sha256": "5c423ac3c07852646a2c4e7e5d35b0c90a143e4e79b0d7646a1d37d322b40dfb",
+      "candidate_sha256": "2634480a87b3fa5a5f6261c2414f82224451f6c745ffe3020e26480d9079dd49",
+      "referee_sha256": "c37030ab224695ae58a53ccb437a25463835fa59be50a920d274f95fe5145323",
+      "started_unix": 1798190320,
+      "finished_unix": 1798190379,
+      "signature_verified": true,
+      "level": 6,
+      "summary": {
+        "holdout_sealed": {
+          "files": 7,
+          "original_bytes": 42565487,
+          "compressed_bytes": 21651690,
+          "ratio": 1.965919842746686,
+          "decode_MB_s": [
+            1979.082133921303,
+            1909.666174072795,
+            2007.395894734901,
+            1959.785243328968,
+            1981.172121836433
+          ],
+          "median_MB_s": 1979.082133921303,
+          "min_MB_s": 1909.666174072795,
+          "max_MB_s": 2007.395894734901,
+          "iqr_MB_s": 21.38687850746487,
+          "mutations": 77,
+          "rejected": 65,
+          "accepted_changed": 11,
+          "accepted_identical": 1,
+          "failed_cases": 0,
+          "decode_median_MB_s": 1979.082133921303,
+          "encode_ns_by_file_in_report_order": [
+            443144736,
+            149475122,
+            419377339,
+            320661085,
+            1266766554,
+            226115605,
+            1686349076
+          ],
+          "encode_ns": 4511889517,
+          "encode_MB_s": 9.434071211101422
+        },
+        "silesia": {
+          "files": 12,
+          "original_bytes": 211938580,
+          "compressed_bytes": 82517940,
+          "ratio": 2.568393975903907,
+          "decode_MB_s": [
+            2576.678084091208,
+            2647.506406761092,
+            2394.136903119224,
+            2198.24630339703,
+            2606.292922528119
+          ],
+          "median_MB_s": 2576.678084091208,
+          "min_MB_s": 2198.24630339703,
+          "max_MB_s": 2647.506406761092,
+          "iqr_MB_s": 212.1560194088947,
+          "mutations": 132,
+          "rejected": 116,
+          "accepted_changed": 16,
+          "accepted_identical": 0,
+          "failed_cases": 0,
+          "decode_median_MB_s": 2576.678084091208,
+          "encode_ns_by_file_in_report_order": [
+            1137810404,
+            6774272818,
+            2089370093,
+            7728538083,
+            828752871,
+            978976304,
+            2269788773,
+            4772783225,
+            622343000,
+            5088493237,
+            608492107,
+            812071211
+          ],
+          "encode_ns": 33711692126,
+          "encode_MB_s": 6.2867974472436305
+        }
+      },
+      "encode_log": "report_L6.log",
+      "encode_log_sha256": "03286b3c066c4e7e84e9e60e0d5e6de535ca156fb299b0c2fbd4fc7ba46ccf75"
+    }
+  },
+  "reference_runs": {
+    "misa77-1": {
+      "report": "reference_misa77_L1.json",
+      "report_sha256": "d20fcbaff10c5e86206aee58f93df74488c3596f65f71fbeb517ff989672d65b",
+      "public_key_sha256": "8a8e4c2e356f30df5cf770880920523e8f70a7178c74327cd2ec33ea53958958",
+      "candidate_sha256": "b2294c2ba34e0190fc9460ef64775ae8fb47a0bd5d445301476f0ee850cbf155",
+      "referee_sha256": "c37030ab224695ae58a53ccb437a25463835fa59be50a920d274f95fe5145323",
+      "started_unix": 1798190482,
+      "finished_unix": 1798190504,
+      "signature_verified": true,
+      "level": 1,
+      "summary": {
+        "holdout_sealed": {
+          "files": 7,
+          "original_bytes": 42565487,
+          "compressed_bytes": 25562215,
+          "ratio": 1.665172090916222,
+          "decode_MB_s": [
+            1621.313895615243,
+            1546.358134844229,
+            1549.753866294016,
+            1582.866628845394,
+            1538.207328316759
+          ],
+          "median_MB_s": 1549.753866294016,
+          "min_MB_s": 1538.207328316759,
+          "max_MB_s": 1621.313895615243,
+          "iqr_MB_s": 36.50849400116522,
+          "mutations": 77,
+          "rejected": 51,
+          "accepted_changed": 26,
+          "accepted_identical": 0,
+          "failed_cases": 0,
+          "decode_median_MB_s": 1549.753866294016
+        },
+        "silesia": {
+          "files": 12,
+          "original_bytes": 211938580,
+          "compressed_bytes": 99073179,
+          "ratio": 2.139212470410382,
+          "decode_MB_s": [
+            2118.325578048187,
+            2103.019972393634,
+            2149.226651473315,
+            2148.872891684441,
+            2104.178376826084
+          ],
+          "median_MB_s": 2118.325578048187,
+          "min_MB_s": 2103.019972393634,
+          "max_MB_s": 2149.226651473315,
+          "iqr_MB_s": 44.6945148583568,
+          "mutations": 132,
+          "rejected": 86,
+          "accepted_changed": 46,
+          "accepted_identical": 0,
+          "failed_cases": 0,
+          "decode_median_MB_s": 2118.325578048187
+        }
+      },
+      "matches_published_streams": true
+    },
+    "misa77-3": {
+      "report": "reference_misa77_L3.json",
+      "report_sha256": "46161f7d620a4c0e20c57266183b5e5043f3500cfa8782fd16e884a23d394835",
+      "public_key_sha256": "a9d42a24abe34eb9f0ce86720e15291e691f9d923893bf4027aa6166a9e67d2e",
+      "candidate_sha256": "b2294c2ba34e0190fc9460ef64775ae8fb47a0bd5d445301476f0ee850cbf155",
+      "referee_sha256": "c37030ab224695ae58a53ccb437a25463835fa59be50a920d274f95fe5145323",
+      "started_unix": 1798190290,
+      "finished_unix": 1798190316,
+      "signature_verified": true,
+      "level": 3,
+      "summary": {
+        "holdout_sealed": {
+          "files": 7,
+          "original_bytes": 42565487,
+          "compressed_bytes": 24341340,
+          "ratio": 1.748691197773007,
+          "decode_MB_s": [
+            1406.176587660587,
+            1620.711939977421,
+            1723.952286212415,
+            1702.069030875415,
+            1626.571970295502
+          ],
+          "median_MB_s": 1626.571970295502,
+          "min_MB_s": 1406.176587660587,
+          "max_MB_s": 1723.952286212415,
+          "iqr_MB_s": 81.35709089799388,
+          "mutations": 77,
+          "rejected": 53,
+          "accepted_changed": 24,
+          "accepted_identical": 0,
+          "failed_cases": 0,
+          "decode_median_MB_s": 1626.571970295502
+        },
+        "silesia": {
+          "files": 12,
+          "original_bytes": 211938580,
+          "compressed_bytes": 90279080,
+          "ratio": 2.347593484559213,
+          "decode_MB_s": [
+            2194.478142839865,
+            2400.421536507956,
+            2301.384036483946,
+            2286.5271134963,
+            2415.14729819283
+          ],
+          "median_MB_s": 2301.384036483946,
+          "min_MB_s": 2194.478142839865,
+          "max_MB_s": 2415.14729819283,
+          "iqr_MB_s": 113.8944230116563,
+          "mutations": 132,
+          "rejected": 90,
+          "accepted_changed": 42,
+          "accepted_identical": 0,
+          "failed_cases": 0,
+          "decode_median_MB_s": 2301.384036483946
+        }
+      },
+      "matches_published_streams": true
+    },
+    "misa77-6": {
+      "report": "reference_misa77_L6.json",
+      "report_sha256": "730b9e2e1e518085f77cf75f2c3d135fc02b9b99f511fe7a8e1641a90eb6cd06",
+      "public_key_sha256": "007843088130ba8c951c5e7ea7ecd2de37b0809bcd1f4e92dcc4b0acef9bdca6",
+      "candidate_sha256": "b2294c2ba34e0190fc9460ef64775ae8fb47a0bd5d445301476f0ee850cbf155",
+      "referee_sha256": "c37030ab224695ae58a53ccb437a25463835fa59be50a920d274f95fe5145323",
+      "started_unix": 1798190507,
+      "finished_unix": 1798190719,
+      "signature_verified": true,
+      "level": 6,
+      "summary": {
+        "holdout_sealed": {
+          "files": 7,
+          "original_bytes": 42565487,
+          "compressed_bytes": 19423926,
+          "ratio": 2.191394623311477,
+          "decode_MB_s": [
+            696.4604848157071,
+            903.250855261505,
+            933.3018779226607,
+            908.3885721095311,
+            740.9442813838317
+          ],
+          "median_MB_s": 903.250855261505,
+          "min_MB_s": 696.4604848157071,
+          "max_MB_s": 933.3018779226607,
+          "iqr_MB_s": 167.4442907256994,
+          "mutations": 77,
+          "rejected": 61,
+          "accepted_changed": 16,
+          "accepted_identical": 0,
+          "failed_cases": 0,
+          "decode_median_MB_s": 903.250855261505
+        },
+        "silesia": {
+          "files": 12,
+          "original_bytes": 211938580,
+          "compressed_bytes": 68546286,
+          "ratio": 3.091904643819798,
+          "decode_MB_s": [
+            1827.930411842709,
+            1628.59125835452,
+            1715.906985332986,
+            1688.045426551404,
+            1724.185107390874
+          ],
+          "median_MB_s": 1715.906985332986,
+          "min_MB_s": 1628.59125835452,
+          "max_MB_s": 1827.930411842709,
+          "iqr_MB_s": 36.13968083946975,
+          "mutations": 132,
+          "rejected": 98,
+          "accepted_changed": 34,
+          "accepted_identical": 0,
+          "failed_cases": 0,
+          "decode_median_MB_s": 1715.906985332986
+        }
+      },
+      "matches_published_streams": true
+    },
+    "zstd-1": {
+      "report": "reference_zstd_L1.json",
+      "report_sha256": "f330755283c7b5c6bba6423555d0eaa8a138321cffa112adda3b0ee01fff6eb7",
+      "public_key_sha256": "ce6fb19d7a6ab82cedaa52c678db7fea9123926a5387229d3ce82a4e47cb049e",
+      "candidate_sha256": "1ab8f5f1bd265015430f24b978d256590968c507f407b3e08602669e2b524f4b",
+      "referee_sha256": "c37030ab224695ae58a53ccb437a25463835fa59be50a920d274f95fe5145323",
+      "started_unix": 1798190389,
+      "finished_unix": 1798190416,
+      "signature_verified": true,
+      "level": 1,
+      "summary": {
+        "holdout_sealed": {
+          "files": 7,
+          "original_bytes": 42565487,
+          "compressed_bytes": 19773227,
+          "ratio": 2.152682867596675,
+          "decode_MB_s": [
+            633.4152584678943,
+            643.5427973515459,
+            648.1266005700312,
+            648.5263141359704,
+            647.4175082567033
+          ],
+          "median_MB_s": 647.4175082567033,
+          "min_MB_s": 633.4152584678943,
+          "max_MB_s": 648.5263141359704,
+          "iqr_MB_s": 4.583803218485286,
+          "mutations": 77,
+          "rejected": 64,
+          "accepted_changed": 13,
+          "accepted_identical": 0,
+          "failed_cases": 0,
+          "decode_median_MB_s": 647.4175082567033
+        },
+        "silesia": {
+          "files": 12,
+          "original_bytes": 211938580,
+          "compressed_bytes": 73229468,
+          "ratio": 2.894170690957361,
+          "decode_MB_s": [
+            559.9813656061189,
+            548.3078321484003,
+            539.9745226318332,
+            577.7114433415451,
+            592.2915612500187
+          ],
+          "median_MB_s": 559.9813656061189,
+          "min_MB_s": 539.9745226318332,
+          "max_MB_s": 592.2915612500187,
+          "iqr_MB_s": 29.4036111931448,
+          "mutations": 132,
+          "rejected": 110,
+          "accepted_changed": 22,
+          "accepted_identical": 0,
+          "failed_cases": 0,
+          "decode_median_MB_s": 559.9813656061189
+        }
+      },
+      "matches_published_streams": true
+    },
+    "lz4-1": {
+      "report": "reference_lz4_L1.json",
+      "report_sha256": "13bd796b669275bf44d036e2c7d48a4dbc7b379aa7da3b31217af77e271b87f4",
+      "public_key_sha256": "06b933bb1fb7feda5a2db06964847024dcda8fd1f3ed82310ea27210eb34c8aa",
+      "candidate_sha256": "40a855bbcbbd4769301ba07d3c1a691e9af05c73da47fa8f7ab16c8c215730fb",
+      "referee_sha256": "c37030ab224695ae58a53ccb437a25463835fa59be50a920d274f95fe5145323",
+      "started_unix": 1798190420,
+      "finished_unix": 1798190444,
+      "signature_verified": true,
+      "level": 1,
+      "summary": {
+        "holdout_sealed": {
+          "files": 7,
+          "original_bytes": 42565487,
+          "compressed_bytes": 26139539,
+          "ratio": 1.628394708873787,
+          "decode_MB_s": [
+            1538.8472324132,
+            1518.068120730917,
+            1483.891860957594,
+            1469.687426456046,
+            1465.580075913872
+          ],
+          "median_MB_s": 1483.891860957594,
+          "min_MB_s": 1465.580075913872,
+          "max_MB_s": 1538.8472324132,
+          "iqr_MB_s": 48.38069427487085,
+          "mutations": 77,
+          "rejected": 44,
+          "accepted_changed": 27,
+          "accepted_identical": 6,
+          "failed_cases": 0,
+          "decode_median_MB_s": 1483.891860957594
+        },
+        "silesia": {
+          "files": 12,
+          "original_bytes": 211938580,
+          "compressed_bytes": 100296726,
+          "ratio": 2.113115636496449,
+          "decode_MB_s": [
+            1530.618147031829,
+            1569.083560663432,
+            1632.149208362285,
+            1531.239031670143,
+            1531.25208621309
+          ],
+          "median_MB_s": 1531.25208621309,
+          "min_MB_s": 1530.618147031829,
+          "max_MB_s": 1632.149208362285,
+          "iqr_MB_s": 37.84452899328949,
+          "mutations": 132,
+          "rejected": 76,
+          "accepted_changed": 56,
+          "accepted_identical": 0,
+          "failed_cases": 0,
+          "decode_median_MB_s": 1531.25208621309
+        }
+      },
+      "matches_published_streams": true
+    },
+    "lz4-9": {
+      "report": "reference_lz4_L9.json",
+      "report_sha256": "e01a63d00ca2ab3d823833c2f8dab3be199efe706b6a73bb526686273d67085f",
+      "public_key_sha256": "7a6432931f141140ce034cb1aaa0022323c943e17fdb16a6990c4a115640ccc7",
+      "candidate_sha256": "40a855bbcbbd4769301ba07d3c1a691e9af05c73da47fa8f7ab16c8c215730fb",
+      "referee_sha256": "c37030ab224695ae58a53ccb437a25463835fa59be50a920d274f95fe5145323",
+      "started_unix": 1798190448,
+      "finished_unix": 1798190478,
+      "signature_verified": true,
+      "level": 9,
+      "summary": {
+        "holdout_sealed": {
+          "files": 7,
+          "original_bytes": 42565487,
+          "compressed_bytes": 20876228,
+          "ratio": 2.038945301804521,
+          "decode_MB_s": [
+            1213.346625975765,
+            1224.111115405684,
+            1243.988344957689,
+            1208.796581727658,
+            1200.16806390026
+          ],
+          "median_MB_s": 1213.346625975765,
+          "min_MB_s": 1200.16806390026,
+          "max_MB_s": 1243.988344957689,
+          "iqr_MB_s": 15.31453367802646,
+          "mutations": 77,
+          "rejected": 44,
+          "accepted_changed": 31,
+          "accepted_identical": 2,
+          "failed_cases": 0,
+          "decode_median_MB_s": 1213.346625975765
+        },
+        "silesia": {
+          "files": 12,
+          "original_bytes": 211938580,
+          "compressed_bytes": 77889824,
+          "ratio": 2.721004736125736,
+          "decode_MB_s": [
+            1870.01056041585,
+            1910.959527302952,
+            1932.932695979908,
+            1902.727286153059,
+            1901.185503941999
+          ],
+          "median_MB_s": 1902.727286153059,
+          "min_MB_s": 1870.01056041585,
+          "max_MB_s": 1932.932695979908,
+          "iqr_MB_s": 9.77402336095247,
+          "mutations": 132,
+          "rejected": 77,
+          "accepted_changed": 55,
+          "accepted_identical": 0,
+          "failed_cases": 0,
+          "decode_median_MB_s": 1902.727286153059
+        }
+      },
+      "matches_published_streams": true
+    }
+  },
+  "published_baselines": {
+    "source": "../../bench/baselines_zen5.json",
+    "sha256": "bb4937dd04b63b0ec26188604d51df5fc37ea97b39104c3160f49a709f6de348",
+    "rows": {
+      "misa77-1": {
+        "silesia": {
+          "original_bytes": 211938580,
+          "compressed_bytes": 99073179,
+          "ratio": 2.1392124704103823,
+          "encode_MB_s": 171.2137780936769,
+          "decode_median_MB_s": 3128.0049172318804
+        },
+        "holdout_sealed": {
+          "original_bytes": 42565487,
+          "compressed_bytes": 25562215,
+          "ratio": 1.6651720909162215,
+          "encode_MB_s": 210.67857672101863,
+          "decode_median_MB_s": 4546.120675614264
+        }
+      },
+      "misa77-3": {
+        "silesia": {
+          "original_bytes": 211938580,
+          "compressed_bytes": 90279080,
+          "ratio": 2.3475934845592135,
+          "encode_MB_s": 60.57441893361387,
+          "decode_median_MB_s": 5257.445254940299
+        },
+        "holdout_sealed": {
+          "original_bytes": 42565487,
+          "compressed_bytes": 24341340,
+          "ratio": 1.7486911977730069,
+          "encode_MB_s": 55.057297136621415,
+          "decode_median_MB_s": 5493.462125680303
+        }
+      },
+      "misa77-6": {
+        "silesia": {
+          "original_bytes": 211938580,
+          "compressed_bytes": 68546286,
+          "ratio": 3.091904643819798,
+          "encode_MB_s": 1.2776216773211346,
+          "decode_median_MB_s": 3095.288512571879
+        },
+        "holdout_sealed": {
+          "original_bytes": 42565487,
+          "compressed_bytes": 19423926,
+          "ratio": 2.191394623311477,
+          "encode_MB_s": 1.4571986229980096,
+          "decode_median_MB_s": 2805.1308165186674
+        }
+      },
+      "zstd-1": {
+        "silesia": {
+          "original_bytes": 211938580,
+          "compressed_bytes": 73229468,
+          "ratio": 2.8941706909573615,
+          "encode_MB_s": 224.7724322428328,
+          "decode_median_MB_s": 641.2010639846013
+        },
+        "holdout_sealed": {
+          "original_bytes": 42565487,
+          "compressed_bytes": 19773227,
+          "ratio": 2.152682867596675,
+          "encode_MB_s": 228.4004307347278,
+          "decode_median_MB_s": 818.4624991080466
+        }
+      },
+      "lz4-1": {
+        "silesia": {
+          "original_bytes": 211938580,
+          "compressed_bytes": 100296726,
+          "ratio": 2.1131156364964494,
+          "encode_MB_s": 297.53523955024605,
+          "decode_median_MB_s": 2190.440151919628
+        },
+        "holdout_sealed": {
+          "original_bytes": 42565487,
+          "compressed_bytes": 26139539,
+          "ratio": 1.628394708873787,
+          "encode_MB_s": 314.3777174223124,
+          "decode_median_MB_s": 2628.9215739256456
+        }
+      },
+      "lz4-9": {
+        "silesia": {
+          "original_bytes": 211938580,
+          "compressed_bytes": 77889824,
+          "ratio": 2.7210047361257357,
+          "encode_MB_s": 18.203321217899198,
+          "decode_median_MB_s": 2124.7226145214768
+        },
+        "holdout_sealed": {
+          "original_bytes": 42565487,
+          "compressed_bytes": 20876228,
+          "ratio": 2.0389453018045214,
+          "encode_MB_s": 16.976354944889138,
+          "decode_median_MB_s": 2200.9398083846963
+        }
+      }
+    }
+  },
+  "level3_vs_current_misa77_3": {
+    "silesia": {
+      "packed_bytes_saved": 3402103,
+      "packed_percent_saved": 3.768428964938497,
+      "median_decode_percent_change": 19.253235721881644
+    },
+    "holdout_sealed": {
+      "packed_bytes_saved": 1001575,
+      "packed_percent_saved": 4.114707735892931,
+      "median_decode_percent_change": 29.35200204520727
+    }
+  },
+  "validation": {
+    "golden_decoded": 19,
+    "malformed_rejected": 25,
+    "lean_decoded": 57,
+    "lean_per_level": 19,
+    "same_encoded_frame_as_lean": 44,
+    "lean": "leanprover/lean4:v4.37.1",
+    "compatibility_sha256": "7979866077a119de99f37683a9e19f481dea850e517ff80b2ab806ce53df0493",
+    "sanitizer_sha256": "726ae3883413767324fa66c0a9bbae2e0f8500867dc6f9ea33bb3f4acb1434fe",
+    "differential_cases": 18752,
+    "roundtrips": 613,
+    "exhaustive_minima": 517,
+    "mutation_checks": 627,
+    "signed_failures": 0,
+    "note": "The Lean proofs apply to the reference implementation. C++ is tested against that reference. A zero-byte success and rejection share ABI return value zero."
+  },
+  "public_trials_sha256": "73c5cb513d8ee2a3b400184c344555076e8da75a1d0c7a33fe5fd4d67c1c7a4b",
+  "generation_2": [
+    "Test eight-byte literal copies on text-heavy batches. Measure the extra repair rate and cycles per command.",
+    "Investigate another near-distance source on equal-cost matches when it avoids an overlap. Keep the packed byte count fixed.",
+    "Compare adaptive block boundaries with 65,535-byte pieces before revising the format. A larger history or entropy-coded literals would require a new format and new proofs."
+  ]
+}

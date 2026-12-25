@@ -1,0 +1,14 @@
+name = "astra"
+version = "1.0.0"
+defaultTargets = ["Astra", "vectors", "check"]
+
+[[lean_lib]]
+name = "Astra"
+
+[[lean_exe]]
+name = "vectors"
+root = "Vectors"
+
+[[lean_exe]]
+name = "check"
+root = "Check"
